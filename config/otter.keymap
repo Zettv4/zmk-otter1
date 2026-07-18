@@ -7,15 +7,17 @@
 
         alt_r {
             bindings = <&alt_r>;
-            key-positions = <11 12>;
+            key-positions = <16 13>;
             layers = <0>;
+            timeout-ms = <50>;
         };
 
         tab {
             bindings = <&kp TAB>;
             key-positions = <21 22>;
             layers = <0>;
-            timeout-ms = <35>;
+            timeout-ms = <60>;
+            require-prior-idle-ms = <40>;
         };
 
         shift_6 {
@@ -27,7 +29,7 @@
 
         at {
             bindings = <&kp AT_SIGN>;
-            key-positions = <16 17>;
+            key-positions = <17 16>;
             layers = <2>;
             timeout-ms = <35>;
         };
@@ -50,14 +52,16 @@
             bindings = <&kp PRINTSCREEN>;
             key-positions = <21 22 20>;
             layers = <0>;
-            timeout-ms = <35>;
+            timeout-ms = <50>;
+            slow-release;
+            require-prior-idle-ms = <25>;
         };
 
         esc {
             bindings = <&kp ESC>;
             key-positions = <11 10>;
             layers = <0>;
-            timeout-ms = <35>;
+            timeout-ms = <50>;
         };
 
         z {
@@ -86,6 +90,10 @@
             #binding-cells = <2>;
             flavor = "balanced";
             tapping-term-ms = <225>;
+            quick-tap-ms = <175>;
+            require-prior-idle-ms = <100>;
+            hold-trigger-key-positions = <11 12 13 16 17 18>;
+            hold-trigger-on-release;
         };
     };
 
