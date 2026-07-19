@@ -24,16 +24,5 @@ config BT_MAX_CONN
 
 config BT_MAX_PAIRED
     default 5
-
-config ZMK_IDLE_TIMEOUT_MS
-    int "Idle timeout (ms)"
-    depends on ZMK_SLEEP
-    default 300000
-
-config ZMK_IDLE_SLEEP_TIMEOUT_MS
-    int "Idle deep sleep timeout (ms)"
-    depends on ZMK_SLEEP
-    default 1200000 
-
-
+    
 endif
